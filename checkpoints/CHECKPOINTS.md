@@ -5,7 +5,7 @@
 O modelo final do projeto é um YOLOv11s (biblioteca Ultralytics), treinado sobre o conjunto de dados v2 (377 imagens anotadas).
 
 Arquivo: `best.pt`
-Localização: [inserir link — GitHub `checkpoints/best.pt` ou link externo]
+Localização: checkpoints/best.pt (neste repositório)
 Tamanho: ~19 MB
 Arquitetura: YOLOv11s (detector padrão, sem cabeça P2)
 Classe: única: `larva`
