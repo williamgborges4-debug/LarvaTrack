@@ -1,0 +1,4 @@
+volume_ml,n_amostras,media,desvio_padrao,minimo,maximo,mediana
+50mls,11,10.0,0.45,9,11,10.0
+100mls,14,9.57,0.51,9,10,10.0
+150mls,9,9.89,0.33,9,10,10.0
